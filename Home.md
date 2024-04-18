@@ -1,3 +1,4 @@
+### A little bit of behind the scenes
 <p>I try my best to have clean code but sometimes it's hard to do that</p>
 <p>I used Vite for this project, <i>since it's an easy and pretty good toolbox</i></p>
 <br>
